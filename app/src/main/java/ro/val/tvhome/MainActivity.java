@@ -44,8 +44,8 @@ public class MainActivity extends Activity {
         clean.setOnClickListener(v -> cleanRam());
         Button settings = button("Setări");
         settings.setOnClickListener(v -> open(new Intent(Settings.ACTION_SETTINGS)));
-        Button home = button("Ecran principal");
-        home.setOnClickListener(v -> open(new Intent(Settings.ACTION_HOME_SETTINGS)));
+        Button home = button("Activează Home");
+        home.setOnClickListener(v -> open(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)));
         bar.addView(clean);
         bar.addView(settings);
         bar.addView(home);
